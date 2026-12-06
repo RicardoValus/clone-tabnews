@@ -1,0 +1,3 @@
+aula importante:
+Configurar o Prettier
+
